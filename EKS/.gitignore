@@ -1,0 +1,9 @@
+.tfvars
+terraform.tfvars
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate*
+*.tfvars
